@@ -1,0 +1,1 @@
+import{a as s,j as d}from"./motion-4JwfM1HH.js";import{b as e}from"./index-CQ92cB07.js";const t=s.forwardRef(({className:r,...a},o)=>d.jsx("div",{ref:o,className:e("rounded-2xl border border-line bg-panel/80 backdrop-blur-sm transition-all duration-500",r),...a}));t.displayName="Card";export{t as C};
